@@ -12,7 +12,7 @@ La zone sous le champ *Age* n'est pas directement modifiable, mais la présence 
 
 Les *Traits*, les *Hobbies* et les *Métiers* doivent être créés sous forme *d'Objets* que vous pourrez alors glisser sur la feuille de personnage pour les lui ajouter.  
 
-Lors de la création d'un *Trait*, vous devrez sélectionner une *Caractéristique* par défaut à laquelle ce *Trait* sera attaché. La description est pour l'heure purement indicative, et donc optionnelle.  
+Lors de la création d'un *Trait*, vous devrez sélectionner une *Caractéristique par défaut* à laquelle ce *Trait* sera attaché. La description est pour l'heure purement indicative, et donc optionnelle.  
 
 ![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/e0cc93b4-efc9-4e57-8979-08d7a8eb8f7c)
 
@@ -21,4 +21,41 @@ La création d'un *Hobby* ne nécessite que la saisie de son nom. La description
 Lors de la création d'un *Métier*, vous pourrez renseigner le champ *Spécialisation*. S'il est renseigné, vous pourrez alors activer cette *Spécialisation* lors d'un jet de dés *Métier* et bénéficier d'une option de relance.
 
 ![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/fb0545cb-159e-4bfc-ba01-a81538d402d0)
+
+### Modifier un objet de la fiche
+
+Pour agir sur un objet déjà présent sur la fiche de personnage, il suffit de faire un click droit sur l'élément souhaité. Une menu vous permettra d'éditer l'objet ou de le supprimer.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/a25fb90c-3c70-4b28-a19e-2e7fb73224cc)
+
+### Les jets de dés
+
+Sur un objet *Trait*, un click gauche sur l'objet déclenchera l'affichage d'une popup de jet de dés vous demandant la sélection de la *Caractéristique* utilisée pour ce jet. La *Caractéristique par défaut* du *Trait* sera présélectionnée.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/965b5f5d-873e-47f0-b716-43c614dcf094)
+
+Pour effectuer un jet de dés depuis un *Hobby*, un *Métier* ou une *Caractéristique*, il suffit de cliquer sur l'icône de dés présent devant son nom ou derrière sa valeur.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/b6f34f66-eaa8-4833-95a8-6d26c90f437f)
+
+La encore, le click déclenchera l'affichage d'une popup (pour les *Hobbies* ou *Métiers*) ou bien lancera immédiatement les dés sur un jet de *Caractéristique*.
+
+Pour un jet de dés *Hobby*, la popup vous demande la sélection de la *Caractéristique* utilisée pour ce jet.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/04bc6a20-8c40-4ebf-a90f-bba10fb37ec2)
+
+Il en va de même pour un jet de dés *Métier*, avec la possibilité d'activer l'option de *Spécialisation* si cette dernière existe sur ce *Métier*.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/40e62147-5e9b-48e2-a0ab-6f617155c679)
+
+### Résultat du jet de dés
+
+Sur chaque popup, un click sur le bouton *Jeter les dés* procède au jet. Un message dans le Chat vous en indiquera le résultat.  
+Si vous avez activé le module Dice So Nice, vous verrez tout d'abord les dés rouler à l'écran.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/e182116a-2d5d-4448-aec9-fa877a4257f1)
+
+Le message dans le Chat indique la caractéristique utilisée, le résultat de chaque dé et le résultat final retenu.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/6f7f7e82-b33e-4bb1-8d56-22a20bc1292e)
 
