@@ -1,0 +1,1 @@
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/e8be3946-d1e7-4f06-942e-49732337087b)
