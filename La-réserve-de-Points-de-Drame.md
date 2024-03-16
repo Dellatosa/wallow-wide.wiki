@@ -18,4 +18,4 @@ Le maître du jeu dispose de trois boutons d'action pour gérer cette réserve :
 
 ### Déplacer le widget
 
-Si vous placer le curseur de la souris juste au dessus du nom du widget (*Réserve de Points de Drame*), le curseur prendra la forme d'une croix fléchée et vous pourrez alors glisser déposer le widget à une autre endroit de l'écran.
+Si vous placer le curseur de la souris juste au dessus du nom du widget (*Réserve de Points de Drame*), le curseur prendra la forme d'une croix fléchée et vous pourrez alors glisser déposer le widget à un autre endroit de l'écran.
