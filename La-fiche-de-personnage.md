@@ -55,7 +55,20 @@ Si vous avez activé le module Dice So Nice, vous verrez tout d'abord les dés r
 
 ![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/e182116a-2d5d-4448-aec9-fa877a4257f1)
 
-Le message dans le Chat indique la caractéristique utilisée, le résultat de chaque dé et le résultat final retenu.
+Le message dans le Chat indique la caractéristique utilisée, le *Trait* / *Hobby* / *Métier* le cas échéant, ainsi que le résultat de chaque dé et le résultat final retenu.
 
 ![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/6f7f7e82-b33e-4bb1-8d56-22a20bc1292e)
 
+Sur un jet de *Trait* ou de *Hobby*, et si vous n'avez pas déjà utilisé vos deux *Points de Drame*, le message vous propose l'option de dépenser un *Point de Drame* pour garder le meilleur dé.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/0cae7a90-fcd4-43a9-82f2-a5e2551a3cba)
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/a60cbee9-807b-45b4-b37f-74ec322cbde5)
+
+Le *Point de Drame* utilisé apparait immédiatement sur la fiche de personnage.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/a50b9f59-7b58-4432-a01f-ac68effffb82)
+
+Sur un jet de *Métier* avec l'option *Spécialisation* active, vous pouvez utiliser le bouton dédié pour utiliser votre relance. Le résultat retenu est automatiquement celui du meilleur des trois dés.
+
+![image](https://github.com/Dellatosa/wallow-wide/assets/68203012/2cde85e7-5362-416c-9c5e-02ac9f482c35)
